@@ -14,7 +14,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Kohana](http://kohanaframework.org/)
 * [Laravel](http://laravel.com/)
 * [Lithium](http://lithify.me/)
-* [Nette Framework](http://nette.org/)
+* [Nette Framework](http://nette.org/en/)
 * [Symfony](http://symfony.com/)
 * [Yii](http://www.yiiframework.com/)
 * [Zend Framework](http://framework.zend.com/)
