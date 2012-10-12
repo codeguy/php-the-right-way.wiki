@@ -9,7 +9,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Aura](http://auraphp.github.com)
 * [CakePHP](http://cakephp.org/)
 * [CodeIgniter](http://codeigniter.com/)
-* [FLOW3](http://flow3.typo3.org/)
+* [TYPO3 Flow](http://flow.typo3.org/) [FLOW3]
 * [FuelPHP](http://fuelphp.com/)
 * [Kohana](http://kohanaframework.org/)
 * [Laravel](http://laravel.com/)
