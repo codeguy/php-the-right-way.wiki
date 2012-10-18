@@ -23,11 +23,9 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 
 * [Bullet](http://bulletphp.com/)
 * [Fat-Free](http://bcosca.github.com/fatfree/)
-* [Limonade](http://limonade-php.github.com/)
 * [MicroMVC](http://micromvc.com/)
 * [Silex](http://silex.sensiolabs.org/)
 * [Slim](http://www.slimframework.com/)
-* [TinyMVC] (http://tinymvc.com/)
 
 You can see a more complete list - including more historical entries - on the two websites below:
 
