@@ -21,7 +21,6 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 
 ## Micro Frameworks
 
-* [Bullet](http://bulletphp.com/)
 * [Fat-Free](http://bcosca.github.com/fatfree/)
 * [MicroMVC](http://micromvc.com/)
 * [Silex](http://silex.sensiolabs.org/)
