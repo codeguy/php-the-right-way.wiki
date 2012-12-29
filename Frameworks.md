@@ -15,6 +15,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Laravel](http://laravel.com/)
 * [Lithium](http://lithify.me/)
 * [Nette Framework](http://nette.org/en/)
+* [Phalcon](http://phalconphp.com/)
 * [Symfony](http://symfony.com/)
 * [Yii](http://www.yiiframework.com/)
 * [Zend Framework](http://framework.zend.com/)
