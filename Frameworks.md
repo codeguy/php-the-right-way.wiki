@@ -20,6 +20,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [PPI](http://www.ppi.io)
 * [Symfony](http://symfony.com/)
 * [Yii](http://www.yiiframework.com/)
+* [ZanPHP Framework](http://www.zanphp.com/)
 * [Zend Framework](http://framework.zend.com/)
 
 ## Micro Frameworks
