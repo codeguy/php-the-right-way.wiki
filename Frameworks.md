@@ -40,7 +40,7 @@ You can see a more complete list - including more historical entries - on the tw
 * The framework must be considered "active"
 * The framework must have a stable version released
 * The latest stable version must be within the last 18 months
-* The framework needs to be within the last three stable versions of PHP (i.e., now 5.4 is stable, no 5.1 frameworks are allowed)
+* The framework needs to be within the last three stable versions of PHP (i.e., now 5.5 is stable, no 5.2 frameworks are allowed)
 * The framework needs 500 or more people watching it on GitHub or BitBucket
 * The framework must have a website, with documentation
 
