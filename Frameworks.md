@@ -12,7 +12,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [CakePHP](http://cakephp.org/)
 * [TYPO3 Flow](http://flow.typo3.org/) [FLOW3]
 * [FuelPHP](http://fuelphp.com/)
-* [Joomla Framework](http://developer.joomla.org/)
+* [Joomla Framework](http://framework.joomla.org/)
 * [Kohana](http://kohanaframework.org/)
 * [Laravel](http://laravel.com/)
 * [Lithium](http://lithify.me/)
