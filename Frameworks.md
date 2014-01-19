@@ -15,7 +15,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Joomla Framework](http://framework.joomla.org/)
 * [Kohana](http://kohanaframework.org/)
 * [Laravel](http://laravel.com/)
-* [Lithium](http://lithify.me/)
+* [Lithium](http://li3.me/)
 * [Nette Framework](http://nette.org/en/)
 * [Phalcon](http://phalconphp.com/)
 * [PPI](http://www.ppi.io)
