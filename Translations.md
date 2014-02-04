@@ -1,13 +1,83 @@
-* Bulgarian <https://github.com/metala/php-the-right-way-l10n-bg_BG>
-* Catalan <https://github.com/WaKeMaTTa/php-the-right-way>
-* Chinese <https://github.com/wulijun/php-the-right-way>
-* English <https://github.com/codeguy/php-the-right-way>
-* German <https://github.com/rwetzlmayr/php-the-right-way/>
-* Japanese <https://github.com/m-takagi/php-the-right-way>
-* Korean <https://github.com/wafe/php-the-right-way>
-* Italian <https://github.com/alessandro1997/php-the-right-way>
-* Polish <https://github.com/bartosz-maciaszek/php-the-right-way>
-* Russian <https://github.com/getjump/ru-php-the-right-way>
-* Spanish <https://github.com/phpdevenezuela/php-the-right-way>
-* Turkish <https://github.com/hkulekci/php-the-right-way>
-* Ukranian <https://github.com/iflista/php-the-right-way>
+## Bulgarian
+
+Status: Complete
+Repo: <https://github.com/metala/php-the-right-way-l10n-bg_BG>
+Url: <http://bg.phptherightway.com/>
+
+## Catalan
+
+Status: Broken
+Url: <https://github.com/WaKeMaTTa/php-the-right-way>
+Repo: <https://github.com/WaKeMaTTa/php-the-right-way>
+
+## Chinese
+
+Status: Complete
+Repo: <https://github.com/wulijun/php-the-right-way>
+Url: <http://wulijun.github.com/php-the-right-way>
+
+## English
+
+Status: Complete
+Repo: <https://github.com/codeguy/php-the-right-way>
+Url: <http://www.phptherightway.com/>
+
+## German 
+
+Status: Complete
+Repo: <https://github.com/rwetzlmayr/php-the-right-way/>
+Url: <http://rwetzlmayr.github.io/php-the-right-way/>
+
+## Japanese 
+
+Status: Complete
+Repo: <https://github.com/m-takagi/php-the-right-way>
+Url: <http://ja.phptherightway.com/>
+
+## Korean 
+
+Status: Complete
+Repo: <https://github.com/wafe/php-the-right-way>
+Url: <http://wafe.github.io/php-the-right-way/>
+
+## Italian 
+
+Status: Complete
+Repo: <https://github.com/alessandro1997/php-the-right-way>
+Url: <http://it.phptherightway.com/>
+
+## Polish 
+
+Status: Complete
+Repo: <https://github.com/bartosz-maciaszek/php-the-right-way>
+Url: <http://pl.phptherightway.com/>
+
+## Portuguese
+
+Status: Complete
+Repo: <https://github.com/klaussilveira/php-the-right-way>
+Url: <http://br.phptherightway.com/>
+
+## Russian 
+
+Status: Complete
+Repo: <https://github.com/getjump/ru-php-the-right-way>
+Url: <http://getjump.github.io/ru-php-the-right-way>
+
+## Spanish 
+
+Status: Complete
+Repo: <https://github.com/phpdevenezuela/php-the-right-way>
+Url: <http://lamaneracorrecta.php.org.ve/>
+
+## Turkish 
+
+Status: Complete
+Repo: <https://github.com/hkulekci/php-the-right-way>
+Url: <http://hkulekci.github.io/php-the-right-way/>
+
+## Ukranian 
+
+Status: Complete
+Repo: <https://github.com/iflista/php-the-right-way>
+Url: <http://iflista.github.com/php-the-right-way/>
