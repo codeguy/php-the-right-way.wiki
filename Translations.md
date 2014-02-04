@@ -1,32 +1,32 @@
 ## Bulgarian
 
-Status: Complete
-Repo: <https://github.com/metala/php-the-right-way-l10n-bg_BG>
-Url: <http://bg.phptherightway.com/>
+* Status: Complete
+* Repo: <https://github.com/metala/php-the-right-way-l10n-bg_BG>
+* Url: <http://bg.phptherightway.com/>
 
 ## Catalan
 
-Status: Broken
-Url: <https://github.com/WaKeMaTTa/php-the-right-way>
-Repo: <https://github.com/WaKeMaTTa/php-the-right-way>
+* Status: Broken
+* Url: <https://github.com/WaKeMaTTa/php-the-right-way>
+* Repo: <https://github.com/WaKeMaTTa/php-the-right-way>
 
 ## Chinese
 
-Status: Complete
-Repo: <https://github.com/wulijun/php-the-right-way>
-Url: <http://wulijun.github.com/php-the-right-way>
+* Status: Complete
+* Repo: <https://github.com/wulijun/php-the-right-way>
+* Url: <http://wulijun.github.com/php-the-right-way>
 
 ## English
 
-Status: Complete
-Repo: <https://github.com/codeguy/php-the-right-way>
-Url: <http://www.phptherightway.com/>
+* Status: Complete
+* Repo: <https://github.com/codeguy/php-the-right-way>
+* Url: <http://www.phptherightway.com/>
 
 ## German 
 
-Status: Complete
-Repo: <https://github.com/rwetzlmayr/php-the-right-way/>
-Url: <http://rwetzlmayr.github.io/php-the-right-way/>
+* Status: Complete
+* Repo: <https://github.com/rwetzlmayr/php-the-right-way/>
+* Url: <http://rwetzlmayr.github.io/php-the-right-way/>
 
 ## Japanese 
 
