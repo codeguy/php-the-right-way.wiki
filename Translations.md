@@ -7,4 +7,5 @@
 * Polish <https://github.com/bartosz-maciaszek/php-the-right-way>
 * Russian <https://github.com/getjump/ru-php-the-right-way>
 * Spanish <https://github.com/phpdevenezuela/php-the-right-way>
+* Turkish <https://github.com/hkulekci/php-the-right-way>
 * Ukranian <https://github.com/iflista/php-the-right-way>
