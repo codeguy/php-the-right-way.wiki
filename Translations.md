@@ -30,54 +30,54 @@ Url: <http://rwetzlmayr.github.io/php-the-right-way/>
 
 ## Japanese 
 
-Status: Complete
-Repo: <https://github.com/m-takagi/php-the-right-way>
-Url: <http://ja.phptherightway.com/>
+* Status: Complete
+* Repo: <https://github.com/m-takagi/php-the-right-way>
+* Url: <http://ja.phptherightway.com/>
 
 ## Korean 
 
-Status: Complete
-Repo: <https://github.com/wafe/php-the-right-way>
-Url: <http://wafe.github.io/php-the-right-way/>
+* Status: Complete
+* Repo: <https://github.com/wafe/php-the-right-way>
+* Url: <http://wafe.github.io/php-the-right-way/>
 
 ## Italian 
 
-Status: Complete
-Repo: <https://github.com/alessandro1997/php-the-right-way>
-Url: <http://it.phptherightway.com/>
+* Status: Complete
+* Repo: <https://github.com/alessandro1997/php-the-right-way>
+* Url: <http://it.phptherightway.com/>
 
 ## Polish 
 
-Status: Complete
-Repo: <https://github.com/bartosz-maciaszek/php-the-right-way>
-Url: <http://pl.phptherightway.com/>
+* tatus: Complete
+* epo: <https://github.com/bartosz-maciaszek/php-the-right-way>
+* rl: <http://pl.phptherightway.com/>
 
 ## Portuguese
 
-Status: Complete
-Repo: <https://github.com/klaussilveira/php-the-right-way>
-Url: <http://br.phptherightway.com/>
+* Status: Complete
+* Repo: <https://github.com/klaussilveira/php-the-right-way>
+* Url: <http://br.phptherightway.com/>
 
 ## Russian 
 
-Status: Complete
-Repo: <https://github.com/getjump/ru-php-the-right-way>
-Url: <http://getjump.github.io/ru-php-the-right-way>
+* Status: Complete
+* Repo: <https://github.com/getjump/ru-php-the-right-way>
+* Url: <http://getjump.github.io/ru-php-the-right-way>
 
 ## Spanish 
 
-Status: Complete
-Repo: <https://github.com/phpdevenezuela/php-the-right-way>
-Url: <http://lamaneracorrecta.php.org.ve/>
+* Status: Complete
+* Repo: <https://github.com/phpdevenezuela/php-the-right-way>
+* Url: <http://lamaneracorrecta.php.org.ve/>
 
 ## Turkish 
 
-Status: Complete
-Repo: <https://github.com/hkulekci/php-the-right-way>
-Url: <http://hkulekci.github.io/php-the-right-way/>
+* Status: Complete
+* Repo: <https://github.com/hkulekci/php-the-right-way>
+* Url: <http://hkulekci.github.io/php-the-right-way/>
 
 ## Ukranian 
 
-Status: Complete
-Repo: <https://github.com/iflista/php-the-right-way>
-Url: <http://iflista.github.com/php-the-right-way/>
+* Status: Complete
+* Repo: <https://github.com/iflista/php-the-right-way>
+* Url: <http://iflista.github.com/php-the-right-way/>
