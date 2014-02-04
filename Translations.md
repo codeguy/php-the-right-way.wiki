@@ -3,3 +3,4 @@
 * Korean <https://github.com/wafe/php-the-right-way>
 * Italian <https://github.com/alessandro1997/php-the-right-way>
 * Polish <https://github.com/bartosz-maciaszek/php-the-right-way>
+* Russian <https://github.com/getjump/ru-php-the-right-way>
