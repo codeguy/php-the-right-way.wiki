@@ -1,4 +1,5 @@
 * Bulgarian <https://github.com/metala/php-the-right-way-l10n-bg_BG>
+* Catalan <https://github.com/WaKeMaTTa/php-the-right-way>
 * Chinese <https://github.com/wulijun/php-the-right-way>
 * German <https://github.com/rwetzlmayr/php-the-right-way/>
 * Japanese <https://github.com/m-takagi/php-the-right-way>
