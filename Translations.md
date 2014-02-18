@@ -64,6 +64,12 @@
 * Repo: <https://github.com/getjump/ru-php-the-right-way>
 * Url: <http://getjump.github.io/ru-php-the-right-way>
 
+## Slovenian
+
+* Status: Complete
+* Repo: <https://github.com/paradoxcode/php-the-right-way>
+* Url: <http://sl.phptherightway.com/>
+
 ## Spanish 
 
 * Status: Complete
