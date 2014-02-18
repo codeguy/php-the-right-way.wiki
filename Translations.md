@@ -68,7 +68,7 @@
 
 * Status: Complete
 * Repo: <https://github.com/phpdevenezuela/php-the-right-way>
-* Url: <http://lamaneracorrecta.php.org.ve/>
+* Url: <http://phpdevenezuela.github.io/php-the-right-way/>
 
 ## Turkish 
 
