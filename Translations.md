@@ -70,6 +70,12 @@
 * Repo: <https://github.com/klaussilveira/php-the-right-way>
 * Url: <http://br.phptherightway.com/>
 
+## Romanian
+
+* Status: Needs updated
+* Repo: <https://github.com/bgui/php-the-right-way>
+* Url: https://bgui.github.io/php-the-right-way/
+
 ## Russian 
 
 * Status: Complete
