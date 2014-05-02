@@ -22,6 +22,12 @@
 * Repo: <https://github.com/codeguy/php-the-right-way>
 * Url: <http://www.phptherightway.com/>
 
+## French
+
+* Status: Complete
+* Repo: <https://github.com/eilgin/php-the-right-way>
+* Url: <https://eilgin.github.io/php-the-right-way/>
+
 ## German 
 
 * Status: Complete
