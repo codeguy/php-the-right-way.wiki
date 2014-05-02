@@ -46,6 +46,12 @@
 * Repo: <https://github.com/wafe/php-the-right-way>
 * Url: <http://wafe.github.io/php-the-right-way/>
 
+## Indonesian
+
+* Status: Complete
+* Repo: <https://github.com/andylibrian/php-the-right-way>
+* Url: <http://id.phptherightway.com/>
+
 ## Italian 
 
 * Status: Complete
