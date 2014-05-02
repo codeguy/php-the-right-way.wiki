@@ -82,6 +82,12 @@
 * Repo: <https://github.com/phpdevenezuela/php-the-right-way>
 * Url: <http://phpdevenezuela.github.io/php-the-right-way/>
 
+## Thai
+
+* Status: Complete
+* Repo: <https://github.com/apzentral/php-the-right-way>
+* Url: <https://apzentral.github.io/php-the-right-way/>
+
 ## Turkish 
 
 * Status: Complete
