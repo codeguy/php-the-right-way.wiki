@@ -2,7 +2,7 @@
 
 This page is a resource listing current, actively maintained PHP frameworks. If you are looking for more general information about the different types of PHP frameworks available, then you should look at [PHP The Right Way: Frameworks][phptrw_fw].
 
-Frameworks will be listed as "Legacy" when they are outside the range of the three most recent stable PHP versions, currently PHP 5.3 to PHP 5.5.
+Frameworks will be listed as "Legacy" when they are outside the range of the three most recent stable PHP versions, currently PHP 5.3 to PHP 5.6.
 
 Do you want to add your framework to this list? Please make sure it meets our ragtag [list of requirements](#requirements) first.
 
