@@ -8,7 +8,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 
 ## Full-Stack Frameworks
 
-* [Aura](http://auraphp.github.com)
+* [Aura](http://auraphp.com)
 * [CakePHP](http://cakephp.org/)
 * [TYPO3 Flow](http://flow.typo3.org/) [FLOW3]
 * [FuelPHP](http://fuelphp.com/)
