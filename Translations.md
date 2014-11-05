@@ -67,7 +67,7 @@
 ## Portuguese
 
 * Status: Complete
-* Repo: <https://github.com/klaussilveira/php-the-right-way>
+* Repo: <https://github.com/PHPSP/php-the-right-way>
 * Url: <http://br.phptherightway.com/>
 
 ## Romanian
