@@ -10,11 +10,17 @@
 * Url: <https://github.com/WaKeMaTTa/php-the-right-way>
 * Repo: <https://github.com/WaKeMaTTa/php-the-right-way>
 
-## Chinese
+## Chinese (Simplified)
 
 * Status: Complete
 * Repo: <https://github.com/wulijun/php-the-right-way>
 * Url: <http://wulijun.github.com/php-the-right-way>
+
+## Chinese (Traditional)
+
+* Status: Complete
+* Repo: <https://github.com/laravel-taiwan/php-the-right-way>
+* Url: <http://laravel-taiwan.github.io/php-the-right-way>
 
 ## English
 
