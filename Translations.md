@@ -58,6 +58,12 @@
 * Repo: <https://github.com/alessandro1997/php-the-right-way>
 * Url: <http://it.phptherightway.com/>
 
+## Persian
+
+* Status: Complete
+* Repo: <https://github.com/novid/php-the-right-way>
+* Url: <http://novid.github.io/php-the-right-way/>
+
 ## Polish 
 
 * tatus: Complete
