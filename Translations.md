@@ -72,9 +72,9 @@
 
 ## Polish 
 
-* tatus: Complete
-* epo: <https://github.com/bartosz-maciaszek/php-the-right-way>
-* rl: <http://pl.phptherightway.com/>
+* Status: Complete
+* Repo: <https://github.com/bartosz-maciaszek/php-the-right-way>
+* Url: <http://pl.phptherightway.com/>
 
 ## Portuguese
 
@@ -97,7 +97,7 @@
 ## Slovenian
 
 * Status: Complete
-* Repo: <https://github.com/paradoxcode/php-the-right-way>
+* Repo: <https://github.com/symfony-si/php-the-right-way>
 * Url: <http://sl.phptherightway.com/>
 
 ## Spanish 
