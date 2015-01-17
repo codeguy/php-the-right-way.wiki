@@ -40,6 +40,12 @@
 * Repo: <https://github.com/rwetzlmayr/php-the-right-way/>
 * Url: <http://rwetzlmayr.github.io/php-the-right-way/>
 
+## Hungarian
+
+* Status: In Progress
+* Repo: <https://github.com/mikopet/php-the-right-way/>
+* Url: <http://hu.phptherightway.com/>
+
 ## Japanese 
 
 * Status: Complete
