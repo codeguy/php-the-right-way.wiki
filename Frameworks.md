@@ -22,7 +22,6 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Yii](http://www.yiiframework.com/)
 * [Zend Framework](http://framework.zend.com/)
 * [ThinkPHP](http://www.thinkphp.cn/)
-* [Smce Framework] (https://github.com/imadige/smceframework-MVC)
 
 ### Legacy
 
