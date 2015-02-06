@@ -55,8 +55,8 @@
 ## Korean 
 
 * Status: Complete
-* Repo: <https://github.com/wafe/php-the-right-way>
-* Url: <http://wafe.github.io/php-the-right-way/>
+* Repo: <https://github.com/modernpug/php-the-right-way>
+* Url: <http://modernpug.github.io/php-the-right-way/>
 
 ## Indonesian
 
