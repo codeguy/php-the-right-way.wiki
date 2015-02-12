@@ -100,6 +100,12 @@
 * Repo: <https://github.com/getjump/ru-php-the-right-way>
 * Url: <http://getjump.github.io/ru-php-the-right-way>
 
+## Serbian
+
+* Status: Complete
+* Repo: <http://github.com/smatejic/php-the-right-way/>
+* Url: <http://smatejic.github.io/php-the-right-way/>
+
 ## Slovenian
 
 * Status: Complete
