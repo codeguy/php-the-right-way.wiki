@@ -6,9 +6,9 @@
 
 ## Catalan
 
-* Status: Broken
-* Url: <https://github.com/WaKeMaTTa/php-the-right-way>
-* Repo: <https://github.com/WaKeMaTTa/php-the-right-way>
+* Status: In progress
+* Url: <http://inici.php.cat/>
+* Repo: <https://github.com/phpcat/PHPdeLaManeraCorrecta>
 
 ## Chinese (Simplified)
 
