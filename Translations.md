@@ -7,8 +7,8 @@
 ## Catalan
 
 * Status: In progress
-* Url: <http://inici.php.cat/>
 * Repo: <https://github.com/phpcat/PHPdeLaManeraCorrecta>
+* Url: <http://inici.php.cat/>
 
 ## Chinese (Simplified)
 
