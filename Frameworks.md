@@ -13,6 +13,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [TYPO3 Flow](http://flow.typo3.org/) [FLOW3]
 * [FuelPHP](http://fuelphp.com/)
 * [Joomla Framework](http://framework.joomla.org/)
+* [Drupal Framework](http://drupal.org/)
 * [Laravel](http://laravel.com/)
 * [Lithium](http://li3.me/)
 * [Nette Framework](http://nette.org/en/)
