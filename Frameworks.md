@@ -32,6 +32,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 ## Micro Frameworks
 
 * [Fat-Free](https://github.com/bcosca/fatfree)
+* [Lumen](http://lumen.laravel.com/)
 * [MicroMVC](http://micromvc.com/)
 * [Silex](http://silex.sensiolabs.org/)
 * [Slim](http://www.slimframework.com/)
