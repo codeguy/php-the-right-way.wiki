@@ -23,10 +23,10 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Yii](http://www.yiiframework.com/)
 * [Zend Framework](http://framework.zend.com/)
 * [ThinkPHP](http://www.thinkphp.cn/)
+* [CodeIgniter](http://codeigniter.com/)
 
 ### Legacy
 
-* [CodeIgniter](http://codeigniter.com/)
 * [Kohana](http://kohanaframework.org/)
 
 ## Micro Frameworks
