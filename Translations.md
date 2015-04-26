@@ -13,8 +13,8 @@
 ## Chinese (Simplified)
 
 * Status: Complete
-* Repo: <https://github.com/wulijun/php-the-right-way>
-* Url: <http://wulijun.github.com/php-the-right-way>
+* Repo: <https://github.com/laravel-china/php-the-right-way/>
+* Url: <http://laravel-china.github.io/php-the-right-way/>
 
 ## Chinese (Traditional)
 
