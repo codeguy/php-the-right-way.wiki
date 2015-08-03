@@ -135,3 +135,9 @@
 * Status: Complete
 * Repo: <https://github.com/iflista/php-the-right-way>
 * Url: <http://iflista.github.com/php-the-right-way/>
+
+## Hebrew
+
+* Status: In Progress
+* Repo: <https://github.com/eranmatis/php-the-right-way>
+* Url: <http://eranmatis.github.io/php-the-right-way/>
