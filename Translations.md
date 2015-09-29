@@ -103,8 +103,8 @@
 ## Serbian
 
 * Status: Complete
-* Repo: <http://github.com/smatejic/php-the-right-way/>
-* Url: <http://smatejic.github.io/php-the-right-way/>
+* Repo: <https://github.com/phpsrbija/php-the-right-way>
+* Url: <http://phpsrbija.github.io/php-the-right-way>
 
 ## Slovenian
 
