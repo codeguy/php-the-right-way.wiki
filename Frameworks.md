@@ -10,7 +10,8 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 
 * [Aura](http://auraphp.com)
 * [CakePHP](http://cakephp.org/)
-* [TYPO3 Flow](http://flow.typo3.org/) [FLOW3]
+* [Flow/Neos](https://www.neos.io/) [aka TYPO3 Flow aka FLOW3]
+* [TYPO3](http://typo3.org/)
 * [FuelPHP](http://fuelphp.com/)
 * [Joomla Framework](http://framework.joomla.org/)
 * [Drupal Framework](http://drupal.org/)
