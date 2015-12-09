@@ -41,7 +41,6 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 
 You can see a more complete list - including more historical entries - on the two websites below:
 
-* [phpframeworks.com](http://www.phpframeworks.com/)
 * [Wikipedia - PHP Frameworks](https://en.wikipedia.org/wiki/Comparison_of_web_application_frameworks#PHP_2)
 
 <h2 id="wiki-requirements">Requirements</h2>
