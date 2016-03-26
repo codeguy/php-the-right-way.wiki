@@ -82,7 +82,7 @@
 * Repo: <https://github.com/bartosz-maciaszek/php-the-right-way>
 * Url: <http://pl.phptherightway.com/>
 
-## Portuguese
+## Portuguese (Brazil)
 
 * Status: Complete
 * Repo: <https://github.com/PHPSP/php-the-right-way>
