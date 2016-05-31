@@ -141,3 +141,9 @@
 * Status: In Progress
 * Repo: <https://github.com/eranmatis/php-the-right-way>
 * Url: <http://eranmatis.github.io/php-the-right-way/>
+
+## Vietnamese
+
+* Status: Complete
+* Repo: <https://github.com/nhaancs/php-the-right-way>
+* Url: <http://nhaancs.github.io/php-the-right-way/>
