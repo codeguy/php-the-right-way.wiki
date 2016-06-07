@@ -39,6 +39,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Slim](http://www.slimframework.com/)
 * [Respect\Rest](http://respect.li/Rest/)
 * [PHPixie](http://phpixie.com/)
+* [blast-turbine](https://github.com/phpthinktank/blast-turbine)
 
 You can see a more complete list - including more historical entries - on the two websites below:
 
