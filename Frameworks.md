@@ -10,21 +10,21 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 
 * [Aura](http://auraphp.com)
 * [CakePHP](http://cakephp.org/)
+* [CodeIgniter](http://codeigniter.com/)
+* [Drupal Framework](http://drupal.org/)
 * [Flow/Neos](https://www.neos.io/) [aka TYPO3 Flow aka FLOW3]
-* [TYPO3](http://typo3.org/)
 * [FuelPHP](http://fuelphp.com/)
 * [Joomla Framework](http://framework.joomla.org/)
-* [Drupal Framework](http://drupal.org/)
 * [Laravel](http://laravel.com/)
 * [Lithium](http://li3.me/)
 * [Nette Framework](http://nette.org/en/)
-* [Yaf](https://github.com/laruence/yaf)
 * [Phalcon](http://phalconphp.com/)
 * [PPI](http://www.ppi.io)
 * [Symfony](http://symfony.com/)
+* [TYPO3](http://typo3.org/)
+* [Yaf](https://github.com/laruence/yaf)
 * [Yii](http://www.yiiframework.com/)
 * [Zend Framework](http://framework.zend.com/)
-* [CodeIgniter](http://codeigniter.com/)
 
 ### Legacy
 
@@ -32,14 +32,14 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 
 ## Micro Frameworks
 
+* [blast-turbine](https://github.com/phpthinktank/blast-turbine)
 * [Fat-Free](https://github.com/bcosca/fatfree)
 * [Lumen](http://lumen.laravel.com/)
 * [MicroMVC](https://github.com/Xeoncross/micromvc)
+* [PHPixie](http://phpixie.com/)
+* [Respect\Rest](http://respect.li/Rest/)
 * [Silex](http://silex.sensiolabs.org/)
 * [Slim](http://www.slimframework.com/)
-* [Respect\Rest](http://respect.li/Rest/)
-* [PHPixie](http://phpixie.com/)
-* [blast-turbine](https://github.com/phpthinktank/blast-turbine)
 
 You can see a more complete list - including more historical entries - on the two websites below:
 
