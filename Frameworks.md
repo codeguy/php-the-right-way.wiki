@@ -37,6 +37,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Lumen](http://lumen.laravel.com/)
 * [MicroMVC](https://github.com/Xeoncross/micromvc)
 * [PHPixie](http://phpixie.com/)
+* [PIMF](http://www.pimf-framework.de/)
 * [Respect\Rest](http://respect.li/Rest/)
 * [Silex](http://silex.sensiolabs.org/)
 * [Slim](http://www.slimframework.com/)
