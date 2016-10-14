@@ -106,6 +106,12 @@
 * Repo: <https://github.com/phpsrbija/php-the-right-way>
 * Url: <http://phpsrbija.github.io/php-the-right-way>
 
+## Slovak
+
+* Status: In Progress
+* Repo: <https://github.com/lukashajdu/php-the-right-way>
+* Url: <http://sk.phptherightway.com/>
+
 ## Slovenian
 
 * Status: Complete
