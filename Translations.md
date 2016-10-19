@@ -1,3 +1,9 @@
+## Arabic
+
+* Status: Complete
+* Repo: <https://github.com/adaroobi/php-the-right-way>
+* Url: <https://adaroobi.github.io/php-the-right-way>
+
 ## Bulgarian
 
 * Status: Complete
