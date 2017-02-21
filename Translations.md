@@ -12,6 +12,13 @@
 * Url: <http://bg.phptherightway.com/>
 * Native name: български
 
+## Bosnian
+
+* Status: In progress
+* Repo: <https://github.com/TheAdnan/php-the-right-way>
+* Url: <https://theadnan.github.io/php-the-right-way/>
+* Native name: Bosanski
+
 ## Catalan
 
 * Status: In progress
