@@ -18,6 +18,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Laravel](http://laravel.com/)
 * [Lithium](http://li3.me/)
 * [Nette Framework](http://nette.org/en/)
+* [Page](http://github.com/h3rb/page/)
 * [Phalcon](http://phalconphp.com/)
 * [PPI](http://www.ppi.io)
 * [Symfony](http://symfony.com/)
