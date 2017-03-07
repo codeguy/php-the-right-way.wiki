@@ -42,6 +42,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Respect\Rest](http://respect.li/Rest/)
 * [Silex](http://silex.sensiolabs.org/)
 * [Slim](http://www.slimframework.com/)
+* [Medoo](http://medoo.in/)
 
 You can see a more complete list - including more historical entries - on the two websites below:
 
