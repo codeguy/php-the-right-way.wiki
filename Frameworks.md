@@ -34,6 +34,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 ## Micro Frameworks
 
 * [blast-turbine](https://github.com/phpthinktank/blast-turbine)
+* [Blink Framework](https://github.com/bixuehujin/blink)
 * [Fat-Free](https://github.com/bcosca/fatfree)
 * [Lumen](http://lumen.laravel.com/)
 * [MicroMVC](https://github.com/Xeoncross/micromvc)
