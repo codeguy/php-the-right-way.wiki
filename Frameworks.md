@@ -37,7 +37,6 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Blink Framework](https://github.com/bixuehujin/blink)
 * [Fat-Free (F3)](https://github.com/bcosca/fatfree)
 * [Lumen](http://lumen.laravel.com/)
-* [MicroMVC](https://github.com/Xeoncross/micromvc) [dead?]
 * [PHPixie](http://phpixie.com/)
 * [PIMF](http://www.pimf-framework.de/)
 * [Respect\Rest](http://respect.github.io/Rest/)
