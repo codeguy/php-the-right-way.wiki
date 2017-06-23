@@ -22,6 +22,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Phalcon](http://phalconphp.com/)
 * [PPI](http://www.ppi.io)
 * [Symfony](http://symfony.com/)
+* [SilverStripe](https://www.silverstripe.org/)
 * [TYPO3](http://typo3.org/)
 * [Yaf](https://github.com/laruence/yaf)
 * [Yii](http://www.yiiframework.com/)
