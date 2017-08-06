@@ -30,7 +30,7 @@
 
 * Status: Complete
 * github Repo: <https://github.com/laravel-china/php-the-right-way/>
-* Website URL: <http://laravel-china.github.io/php-the-right-way/>
+* Website URL: <https://laravel-china.github.io/php-the-right-way/>
 * Native name: 简体中文
 
 ## Chinese (Traditional)
