@@ -117,6 +117,13 @@
 * Website URL: <http://br.phptherightway.com/>
 * Native name: Português do Brasil
 
+## Portuguese (Portugal)
+
+* Status: In Progress
+* github Repo: <https://github.com/SandroMiguel/php-the-right-way>
+* Website URL: <http://pt.phptherightway.com/>
+* Native name: Português (Portugal)
+
 ## Romanian
 
 * Status: Needs updated
