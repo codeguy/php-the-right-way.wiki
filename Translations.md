@@ -19,6 +19,14 @@
 * Website URL: <https://theadnan.github.io/php-the-right-way/>
 * Native name: Bosanski
 
+## Bengali
+
+* Status: In progress
+* github Repo: <https://github.com/jabedbd/php-the-right-way>
+* Website URL: <https://jabedbd.github.io/php-the-right-way/>
+* Native name: ]বাংলা
+
+
 ## Catalan
 
 * Status: In progress
