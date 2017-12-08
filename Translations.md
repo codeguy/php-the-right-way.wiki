@@ -24,7 +24,7 @@
 * Status: In progress
 * github Repo: <https://github.com/jabedbd/php-the-right-way>
 * Website URL: <https://jabedbd.github.io/php-the-right-way/>
-* Native name: ]বাংলা
+* Native name: বাংলা
 
 
 ## Catalan
