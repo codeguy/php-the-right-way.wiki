@@ -1,210 +1,209 @@
-## Arabic
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Arabic
 
 * Status: Complete
-* github Repo: <https://github.com/adaroobi/php-the-right-way>
+* GitHub Repo: <https://github.com/adaroobi/php-the-right-way>
 * Website URL: <https://adaroobi.github.io/php-the-right-way>
 * Native name: العربية
 
-## Bulgarian
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Bulgarian
 
 * Status: Complete
-* github Repo: <https://github.com/metala/php-the-right-way-l10n-bg_BG>
+* GitHub Repo: <https://github.com/metala/php-the-right-way-l10n-bg_BG>
 * Website URL: <http://bg.phptherightway.com/>
 * Native name: български
 
-## Bosnian
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Bosnian
 
 * Status: In progress
-* github Repo: <https://github.com/TheAdnan/php-the-right-way>
+* GitHub Repo: <https://github.com/TheAdnan/php-the-right-way>
 * Website URL: <https://theadnan.github.io/php-the-right-way/>
 * Native name: Bosanski
 
-## Bengali
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Bengali
 
 * Status: In progress
-* github Repo: <https://github.com/jabedbd/php-the-right-way>
+* GitHub Repo: <https://github.com/jabedbd/php-the-right-way>
 * Website URL: <https://jabedbd.github.io/php-the-right-way/>
 * Native name: বাংলা
 
-
-## Catalan
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Catalan
 
 * Status: In progress
-* github Repo: <https://github.com/phpcat/PHPdeLaManeraCorrecta>
+* GitHub Repo: <https://github.com/phpcat/PHPdeLaManeraCorrecta>
 * Website URL: <http://inici.php.cat/>
 * Native name: Català
 
-## Chinese (Simplified)
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Chinese (Simplified)
 
 * Status: Complete
-* github Repo: <https://github.com/laravel-china/php-the-right-way/>
+* GitHub Repo: <https://github.com/laravel-china/php-the-right-way/>
 * Website URL: <https://laravel-china.github.io/php-the-right-way/>
 * Native name: 简体中文
 
-## Chinese (Traditional)
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Chinese (Traditional)
 
 * Status: Complete
-* github Repo: <https://github.com/laravel-taiwan/php-the-right-way>
+* GitHub Repo: <https://github.com/laravel-taiwan/php-the-right-way>
 * Website URL: <http://laravel-taiwan.github.io/php-the-right-way>
 * Native name: 繁體中文
 
-## English
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) English
 
 * Status: Complete
-* github Repo: <https://github.com/codeguy/php-the-right-way>
+* GitHub Repo: <https://github.com/codeguy/php-the-right-way>
 * Website URL: <http://www.phptherightway.com/>
 * Native name: English
 
-## French
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) French
 
 * Status: Complete
-* github Repo: <https://github.com/eilgin/php-the-right-way>
+* GitHub Repo: <https://github.com/eilgin/php-the-right-way>
 * Website URL: <https://eilgin.github.io/php-the-right-way/>
 * Native name: Français
 
-## German 
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) German 
 
 * Status: Complete
-* github Repo: <https://github.com/rwetzlmayr/php-the-right-way/>
+* GitHub Repo: <https://github.com/rwetzlmayr/php-the-right-way/>
 * Website URL: <http://rwetzlmayr.github.io/php-the-right-way/>
 * Native name: Deutsch
 
-## Hungarian
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Hungarian
 
 * Status: In Progress
-* github Repo: <https://github.com/mikopet/php-the-right-way/>
+* GitHub Repo: <https://github.com/mikopet/php-the-right-way/>
 * Website URL: <http://hu.phptherightway.com/>
 * Native name: Magyar
 
-## Japanese 
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Japanese 
 
 * Status: Complete
-* github Repo: <https://github.com/m-takagi/php-the-right-way>
+* GitHub Repo: <https://github.com/m-takagi/php-the-right-way>
 * Website URL: <http://ja.phptherightway.com/>
 * Native name: 日本語
 
-## Korean 
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Korean 
 
 * Status: Complete
-* github Repo: <https://github.com/modernpug/php-the-right-way>
+* GitHub Repo: <https://github.com/modernpug/php-the-right-way>
 * Website URL: <http://modernpug.github.io/php-the-right-way/>
 * Native name: 한국어판
 
-## Indonesian
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Indonesian
 
 * Status: Complete
-* github Repo: <https://github.com/andylibrian/php-the-right-way>
+* GitHub Repo: <https://github.com/andylibrian/php-the-right-way>
 * Website URL: <http://id.phptherightway.com/>
 * Native name: Bahasa Indonesia
 
-## Italian 
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Italian 
 
 * Status: Complete
-* github Repo: <https://github.com/alessandro1997/php-the-right-way>
+* GitHub Repo: <https://github.com/alessandro1997/php-the-right-way>
 * Website URL: <http://it.phptherightway.com/>
 * Native name: Italiano
 
-## Persian
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Persian
 
 * Status: Complete
-* github Repo: <https://github.com/novid/php-the-right-way>
+* GitHub Repo: <https://github.com/novid/php-the-right-way>
 * Website URL: <http://novid.github.io/php-the-right-way/>
 * Native name: پارسی
 
-## Polish 
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Polish 
 
 * Status: Complete
-* github Repo: <https://github.com/bartosz-maciaszek/php-the-right-way>
+* GitHub Repo: <https://github.com/bartosz-maciaszek/php-the-right-way>
 * Website URL: <http://pl.phptherightway.com/>
 * Native name: Polski
 
-## Portuguese (Brazil)
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Portuguese (Brazil)
 
 * Status: Complete
-* github Repo: <https://github.com/PHPSP/php-the-right-way>
+* GitHub Repo: <https://github.com/PHPSP/php-the-right-way>
 * Website URL: <http://br.phptherightway.com/>
 * Native name: Português do Brasil
 
-## Portuguese (Portugal)
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Portuguese (Portugal)
 
 * Status: In Progress
-* github Repo: <https://github.com/SandroMiguel/php-the-right-way>
+* GitHub Repo: <https://github.com/SandroMiguel/php-the-right-way>
 * Website URL: <http://pt.phptherightway.com/>
 * Native name: Português (Portugal)
 
-## Romanian
+## ![#17a2b8](https://placehold.it/15/17a2b8/000000?text=+) Romanian
 
 * Status: Needs updated
-* github Repo: <https://github.com/bgui/php-the-right-way>
+* GitHub Repo: <https://github.com/bgui/php-the-right-way>
 * Website URL: https://bgui.github.io/php-the-right-way/
 * Native name: Română
 
-## Russian 
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Russian 
 
 * Status: Complete
-* github Repo: <https://github.com/getjump/ru-php-the-right-way>
+* GitHub Repo: <https://github.com/getjump/ru-php-the-right-way>
 * Website URL: <http://getjump.github.io/ru-php-the-right-way>
 * Native name: Русский язык
 
-## Serbian
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Serbian
 
 * Status: Complete
-* github Repo: <https://github.com/phpsrbija/php-the-right-way>
+* GitHub Repo: <https://github.com/phpsrbija/php-the-right-way>
 * Website URL: <http://phpsrbija.github.io/php-the-right-way>
 * Native name: Srpski
 
-## Slovak
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Slovak
 
 * Status: In Progress
-* github Repo: <https://github.com/lukashajdu/php-the-right-way>
+* GitHub Repo: <https://github.com/lukashajdu/php-the-right-way>
 * Website URL: <http://sk.phptherightway.com/>
 * Native name: Slovenčina
 
-## Slovenian
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Slovenian
 
 * Status: Complete
-* github Repo: <https://github.com/symfony-si/php-the-right-way>
+* GitHub Repo: <https://github.com/symfony-si/php-the-right-way>
 * Website URL: <http://sl.phptherightway.com/>
 * Native name: Slovenščina
 
-## Spanish 
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Spanish 
 
 * Status: Complete
-* github Repo: <https://github.com/phpdevenezuela/php-the-right-way>
+* GitHub Repo: <https://github.com/phpdevenezuela/php-the-right-way>
 * Website URL: <http://phpdevenezuela.github.io/php-the-right-way/>
 * Native name: Español (Latinoamericano)
 
-## Thai
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Thai
 
 * Status: Complete
-* github Repo: <https://github.com/apzentral/php-the-right-way>
-* Url: <https://apzentral.github.io/php-the-right-way/>
+* GitHub Repo: <https://github.com/apzentral/php-the-right-way>
+* Website URL: <https://apzentral.github.io/php-the-right-way/>
 * Native name: ภาษาไทย
 
-## Turkish 
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Turkish 
 
 * Status: Complete
-* github Repo: <https://github.com/hkulekci/php-the-right-way>
+* GitHub Repo: <https://github.com/hkulekci/php-the-right-way>
 * Website URL: <http://hkulekci.github.io/php-the-right-way/>
 * Native name: Türkçe
 
-## Ukranian 
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Ukranian 
 
 * Status: Complete
-* github Repo: <https://github.com/iflista/php-the-right-way>
+* GitHub Repo: <https://github.com/iflista/php-the-right-way>
 * Website URL: <http://iflista.github.com/php-the-right-way/>
 * Native name: Українська
 
-## Hebrew
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Hebrew
 
 * Status: In Progress
-* Repo: <https://github.com/eranmatis/php-the-right-way>
-* Url: <http://eranmatis.github.io/php-the-right-way/>
+* GitHub Repo: <https://github.com/eranmatis/php-the-right-way>
+* Website URL: <http://eranmatis.github.io/php-the-right-way/>
 * Native name: עִבְרִית
 
-## Vietnamese
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Vietnamese
 
 * Status: Complete
-* github Repo: <https://github.com/nhaancs/php-the-right-way>
+* GitHub Repo: <https://github.com/nhaancs/php-the-right-way>
 * Website URL: <http://nhaancs.github.io/php-the-right-way/>
 * Native name: Tiếng Việt
