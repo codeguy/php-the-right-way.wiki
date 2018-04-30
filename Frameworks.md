@@ -20,7 +20,6 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Nette Framework](http://nette.org/en/)
 * [Opulence](https://www.opulencephp.com/)
 * [Phalcon](http://phalconphp.com/)
-* [PPI](http://www.ppi.io)
 * [Symfony](http://symfony.com/)
 * [SilverStripe](https://www.silverstripe.org/)
 * [TYPO3](http://typo3.org/)
