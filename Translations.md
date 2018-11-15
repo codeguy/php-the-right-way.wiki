@@ -204,6 +204,6 @@
 ## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Vietnamese
 
 * Status: Complete
-* GitHub Repo: <https://github.com/nhaancs/php-the-right-way>
-* Website URL: <http://nhaancs.github.io/php-the-right-way/>
+* GitHub Repo: <https://github.com/nguyentranchung/php-the-right-way>
+* Website URL: <https://nguyentranchung.github.io/php-the-right-way/>
 * Native name: Tiếng Việt
