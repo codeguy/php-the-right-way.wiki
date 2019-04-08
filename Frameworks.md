@@ -40,7 +40,6 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [PHPixie](http://phpixie.com/)
 * [PIMF](http://www.pimf-framework.de/)
 * [Respect\Rest](http://respect.github.io/Rest/)
-* [Silex](http://silex.sensiolabs.org/)
 * [Slim](http://www.slimframework.com/)
 * [Medoo](http://medoo.in/)
 
