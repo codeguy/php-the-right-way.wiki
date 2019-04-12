@@ -68,6 +68,13 @@
 * Website URL: <http://rwetzlmayr.github.io/php-the-right-way/>
 * Native name: Deutsch
 
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) German (Rewrite)
+
+* Status: In Progress (Rewrite)
+* GitHub Repo: <https://github.com/joelbladt/php-der-richtige-weg/>
+* Website URL: <http://joelbladt.github.io/php-der-richtige-weg/>
+* Native name: Deutsch
+
 ## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Hungarian
 
 * Status: In Progress
