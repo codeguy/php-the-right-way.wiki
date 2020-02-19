@@ -15,6 +15,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Flow/Neos](https://www.neos.io/) [aka TYPO3 Flow aka FLOW3]
 * [FuelPHP](http://fuelphp.com/)
 * [Joomla Framework](http://framework.joomla.org/)
+* [Laminas](https://docs.laminas.dev/)
 * [Laravel](http://laravel.com/)
 * [Lithium](http://li3.me/)
 * [Nette Framework](http://nette.org/en/)
@@ -36,6 +37,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [~~blast-turbine~~ hawkbit](https://github.com/HawkBitPhp/hawkbit)
 * [Blink Framework](https://github.com/bixuehujin/blink)
 * [Fat-Free (F3)](https://github.com/bcosca/fatfree)
+* [Laminas Mezzio](https://docs.mezzio.dev/)
 * [Lumen](http://lumen.laravel.com/)
 * [PHPixie](http://phpixie.com/)
 * [PIMF](http://www.pimf-framework.de/)
