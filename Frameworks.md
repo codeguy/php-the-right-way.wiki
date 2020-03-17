@@ -44,6 +44,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Respect\Rest](http://respect.github.io/Rest/)
 * [Slim](http://www.slimframework.com/)
 * [Medoo](http://medoo.in/)
+* [Silex](https://silex.symfony.com/)
 
 You can see a more complete list - including more historical entries - on the two websites below:
 
