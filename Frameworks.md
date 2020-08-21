@@ -8,6 +8,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 
 ## Full-Stack Frameworks
 
+* [Bow Framework](http://bowphp.com)
 * [Aura](http://auraphp.com)
 * [CakePHP](http://cakephp.org/)
 * [CodeIgniter](http://codeigniter.com/)
