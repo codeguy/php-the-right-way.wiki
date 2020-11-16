@@ -208,9 +208,9 @@
 * Website URL: <http://eranmatis.github.io/php-the-right-way/>
 * Native name: עִבְרִית
 
-## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Vietnamese
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Vietnamese
 
-* Status: Complete
+* Status: In Progress
 * GitHub Repo: <https://github.com/nguyentranchung/php-the-right-way>
 * Website URL: <https://nguyentranchung.github.io/php-the-right-way/>
 * Native name: Tiếng Việt
