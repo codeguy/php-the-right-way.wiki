@@ -214,3 +214,10 @@
 * GitHub Repo: <https://github.com/nguyentranchung/php-the-right-way>
 * Website URL: <https://nguyentranchung.github.io/php-the-right-way/>
 * Native name: Tiếng Việt
+
+## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Bengali
+
+* Status: In Progress(Rewrite)
+* GitHub Repo: <https://github.com/nayeemdev/php-the-right-way>
+* Website URL: <https://nayeemdev.github.io/php-the-right-way>
+* Native name: বাংলা
