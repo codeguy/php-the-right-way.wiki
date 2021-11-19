@@ -33,6 +33,13 @@
 * Website URL: <http://inici.php.cat/>
 * Native name: Català
 
+## ![f221bfd](https://placehold.it/15/f221bfd/000000?text=+) Czech
+
+* Status: In progress
+* GitHub Repo: <https://github.com/tomchuck/php-the-right-way/>
+* Website URL: <http://sk.phptherightway.com/>
+* Native name: čeština
+
 ## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Chinese (Simplified)
 
 * Status: Complete
