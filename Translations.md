@@ -33,7 +33,7 @@
 * Website URL: <http://inici.php.cat/>
 * Native name: Català
 
-## ![f221bfd](https://placehold.it/15/f221bfd/000000?text=+) Czech
+## ![#f221bfd](https://placehold.it/15/f221bfd/000000?text=+) Czech
 
 * Status: In progress
 * GitHub Repo: <https://github.com/tomchuck/php-the-right-way/>
