@@ -37,7 +37,7 @@
 
 * Status: In progress
 * GitHub Repo: <https://github.com/tomchuck/php-the-right-way/>
-* Website URL: <http://cs.phptherightway.com/>
+* Website URL: <https://tomchuck.github.io/php-the-right-way/>
 * Native name: čeština
 
 ## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Chinese (Simplified)
