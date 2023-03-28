@@ -39,13 +39,13 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Blink Framework](https://github.com/bixuehujin/blink)
 * [Fat-Free (F3)](https://github.com/bcosca/fatfree)
 * [Laminas Mezzio](https://docs.mezzio.dev/)
-* [Lumen](http://lumen.laravel.com/)
+* [Lumen](http://lumen.laravel.com/) -> deprecated to force use of Laravel
 * [PHPixie](http://phpixie.com/)
 * [PIMF](http://www.pimf-framework.de/)
 * [Respect\Rest](http://respect.github.io/Rest/)
 * [Slim](http://www.slimframework.com/)
 * [Medoo](http://medoo.in/)
-* [Silex](https://silex.symfony.com/)
+* [Silex](https://silex.symfony.com/) -> deprecated to force use of Symfony
 
 You can see a more complete list - including more historical entries - on the two websites below:
 
