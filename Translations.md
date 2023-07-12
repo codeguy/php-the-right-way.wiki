@@ -82,13 +82,6 @@
 * Website URL: <http://joelbladt.github.io/php-der-richtige-weg/>
 * Native name: Deutsch
 
-## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Hindi
-
-* Status: In progress
-* GitHub Repo: <https://github.com/namankumar80510/php-the-right-way>
-* Website URL: <https://namankumar80510.github.io/php-the-right-way/>
-* Native name: हिंदी
-
 ## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Hungarian
 
 * Status: In Progress
