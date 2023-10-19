@@ -5,6 +5,13 @@
 * Website URL: <https://adaroobi.github.io/php-the-right-way>
 * Native name: العربية
 
+## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Belarusian
+
+* Status: In progress
+* GitHub Repo: <https://github.com/alroniks/php-the-right-way>
+* Website URL: <https://alroniks.github.io/php-the-right-way/>
+* Native name: Беларуская мова
+
 ## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Bulgarian
 
 * Status: Complete
