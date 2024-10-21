@@ -197,8 +197,8 @@
 ## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Spanish 
 
 * Status: Complete
-* GitHub Repo: <https://github.com/phpdevenezuela/php-the-right-way>
-* Website URL: <http://phpdevenezuela.github.io/php-the-right-way/>
+* GitHub Repo: <https://github.com/wilsenhc/php-the-right-way>
+* Website URL: <https://wilsenhc.github.io/php-the-right-way/>
 * Native name: Español (Latinoamericano)
 
 ## ![#28a745](https://placehold.it/15/28a745/000000?text=+) Thai
