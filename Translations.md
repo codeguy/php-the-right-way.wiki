@@ -77,16 +77,9 @@
 
 ## ![#28a745](https://placehold.it/15/28a745/000000?text=+) German 
 
-* Status: Complete
-* GitHub Repo: <https://github.com/rwetzlmayr/php-the-right-way/>
-* Website URL: <http://rwetzlmayr.github.io/php-the-right-way/>
-* Native name: Deutsch
-
-## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) German (Rewrite)
-
-* Status: In Progress (Rewrite)
-* GitHub Repo: <https://github.com/joelbladt/php-der-richtige-weg/>
-* Website URL: <http://joelbladt.github.io/php-der-richtige-weg/>
+* Status: In Progress
+* GitHub Repo: <https://github.com/skipper-henrik/php-aber-richtig/>
+* Website URL: <https://skipper-henrik.github.io/php-aber-richtig/>
 * Native name: Deutsch
 
 ## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Hungarian
