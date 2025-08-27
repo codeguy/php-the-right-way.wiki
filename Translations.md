@@ -78,8 +78,8 @@
 ## ![#28a745](https://placehold.it/15/28a745/000000?text=+) German 
 
 * Status: In Progress
-* GitHub Repo: <https://github.com/skipper-henrik/php-aber-richtig/>
-* Website URL: <https://skipper-henrik.github.io/php-aber-richtig/>
+* GitHub Repo: <https://github.com/skipper-henrik/php-the-right-way/>
+* Website URL: <https://skipper-henrik.github.io/php-the-right-way/>
 * Native name: Deutsch
 
 ## ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) Hungarian
